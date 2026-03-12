@@ -1,9 +1,9 @@
 {
-  "name": "electron-react-vite-tailwind-template",
+  "name": "CVR PROJECT",
   "private": true,
   "version": "1.0.0",
-  "description": "Template for creating desktop apps with React(TS) + Vite + Electron + Tailwind CSS. Includes a pre-configured development and build setup.",
-  "author": "Eric Jared Villeda Reyes",
+  "description": "Sistema usando vite + electron.",
+  "author": "Cristofer Joel G. Villanueva Rojas",
   "license": "MIT",
   "type": "module",
   "main": "electron/main.cjs",
@@ -33,7 +33,7 @@
     ],
     "nsis": {
       "uninstallDisplayName": "Uninstall this app",
-      "license": "license.txt",
+      "license": "",
       "oneClick": "false",
       "allowToChangeInstallationDirectory": "true"
     },
